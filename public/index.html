@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="description" content="A local, read-only viewer for retained Claude Code sessions.">
+    <title>Claude History Viewer</title>
+    <link rel="stylesheet" href="/assets/styles.css">
+    <script src="/assets/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conversation">Skip to conversation</a>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <div>
+            <strong>Claude History</strong>
+            <span>Local · read-only</span>
+          </div>
+        </div>
+        <form class="search" id="search-form" role="search">
+          <label class="sr-only" for="search-input">Search retained sessions</label>
+          <span aria-hidden="true">⌕</span>
+          <input id="search-input" name="q" type="search" maxlength="200" autocomplete="off" placeholder="Search exact text">
+          <kbd>Enter</kbd>
+        </form>
+        <p class="connection-status" id="connection-status" role="status">Connecting…</p>
+      </header>
+
+      <div class="workspace">
+        <aside class="sidebar" aria-label="Session navigation">
+          <div class="sidebar-heading">
+            <h1>Retained sessions</h1>
+            <button class="icon-button" id="refresh-button" type="button" aria-label="Refresh sessions" title="Refresh sessions">↻</button>
+          </div>
+          <nav id="session-navigation" aria-live="polite"></nav>
+          <section class="retention-note" aria-labelledby="retention-title">
+            <strong id="retention-title">History follows Claude retention</strong>
+            <p>This viewer reads source transcripts in place. When Claude Code or you remove one, it disappears here too.</p>
+          </section>
+        </aside>
+
+        <main class="content" id="conversation" tabindex="-1">
+          <section class="welcome" id="welcome-view">
+            <span class="welcome-mark" aria-hidden="true">⌁</span>
+            <p class="eyebrow">Faithful source view</p>
+            <h2>Choose a session to begin</h2>
+            <p>Messages stay in source order. Tool activity and raw records remain available without cluttering the reading flow.</p>
+          </section>
+
+          <section class="session-view" id="session-view" hidden>
+            <header class="session-header">
+              <div>
+                <p class="eyebrow" id="session-project"></p>
+                <h2 id="session-title"></h2>
+                <p id="session-metadata"></p>
+              </div>
+              <span class="read-only-badge">Read only</span>
+            </header>
+            <div class="timeline" id="timeline" aria-live="polite"></div>
+          </section>
+
+          <section class="search-results" id="search-results" hidden aria-labelledby="search-results-title">
+            <header class="session-header">
+              <div>
+                <p class="eyebrow">Literal source search</p>
+                <h2 id="search-results-title">Search results</h2>
+                <p id="search-summary"></p>
+              </div>
+              <button class="secondary-button" id="close-search" type="button">Close</button>
+            </header>
+            <div id="search-result-list"></div>
+          </section>
+        </main>
+      </div>
+    </div>
+    <noscript>This local viewer requires JavaScript to render session transcripts.</noscript>
+  </body>
+</html>

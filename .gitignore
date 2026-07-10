@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+coverage/
+.cache/
+*.log
+
+# The viewer must not persist copied Claude transcripts in this repository.
+data/
+transcripts/

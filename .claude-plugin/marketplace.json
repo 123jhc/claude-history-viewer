@@ -1,0 +1,37 @@
+{
+  "name": "123jhc-plugins",
+  "owner": {
+    "name": "123jhc"
+  },
+  "description": "123jhc 发布的 Claude Code 插件",
+  "plugins": [
+    {
+      "name": "claude-history-viewer",
+      "source": {
+        "source": "github",
+        "repo": "123jhc/claude-history-viewer"
+      },
+      "description": "本地、只读的 Claude Code CLI 历史记录浏览器",
+      "version": "0.1.0",
+      "author": {
+        "name": "123jhc"
+      },
+      "homepage": "https://github.com/123jhc/claude-history-viewer#readme",
+      "repository": "https://github.com/123jhc/claude-history-viewer",
+      "license": "MIT",
+      "keywords": [
+        "claude-code",
+        "history",
+        "transcript",
+        "local-first",
+        "read-only"
+      ],
+      "category": "Productivity",
+      "tags": [
+        "history",
+        "privacy",
+        "local"
+      ]
+    }
+  ]
+}

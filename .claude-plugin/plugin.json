@@ -1,0 +1,18 @@
+{
+  "name": "claude-history-viewer",
+  "description": "Read-only local viewer for existing Claude Code CLI session transcripts.",
+  "version": "0.1.0",
+  "author": {
+    "name": "123jhc"
+  },
+  "homepage": "https://github.com/123jhc/claude-history-viewer#readme",
+  "repository": "https://github.com/123jhc/claude-history-viewer",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "history",
+    "transcript",
+    "local-first",
+    "read-only"
+  ]
+}

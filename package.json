@@ -1,0 +1,33 @@
+{
+  "name": "claude-history-viewer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local, read-only browser for retained Claude Code CLI transcripts.",
+  "license": "MIT",
+  "author": "123jhc",
+  "homepage": "https://github.com/123jhc/claude-history-viewer#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/123jhc/claude-history-viewer.git"
+  },
+  "bugs": {
+    "url": "https://github.com/123jhc/claude-history-viewer/issues"
+  },
+  "keywords": [
+    "claude-code",
+    "history-viewer",
+    "transcript",
+    "local-first",
+    "read-only"
+  ],
+  "type": "module",
+  "scripts": {
+    "start": "node bin/claude-history-viewer.mjs",
+    "validate": "node scripts/validate-harness.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

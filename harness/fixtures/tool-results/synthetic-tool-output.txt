@@ -1,0 +1,2 @@
+Synthetic persisted output line one.
+Synthetic persisted output line two.

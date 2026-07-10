@@ -1,0 +1,4 @@
+{"type":"user","uuid":"user-1","parentUuid":null,"sessionId":"fixture-edge","timestamp":"2026-01-03T08:00:00.000Z","cwd":"/workspace/demo","version":"2.1.162","message":{"role":"user","content":"Show records around an unsupported event."}}
+{"type":"future-event","sessionId":"fixture-edge","timestamp":"2026-01-03T08:00:01.000Z","futureField":{"enabled":true}}
+this line is intentionally malformed json
+{"type":"assistant","uuid":"assistant-1","parentUuid":"user-1","sessionId":"fixture-edge","timestamp":"2026-01-03T08:00:02.000Z","cwd":"/workspace/demo","version":"2.1.162","message":{"id":"message-1","type":"message","role":"assistant","model":"synthetic-model","content":[{"type":"text","text":"Valid records after the malformed line remain visible."}],"stop_reason":"end_turn","stop_sequence":null,"usage":{"input_tokens":10,"output_tokens":10}}}
